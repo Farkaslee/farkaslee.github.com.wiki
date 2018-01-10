@@ -5,3 +5,4 @@
 ### 虚拟机
 ### 中间件
 ### 过往问题
+### [零基础入门深度学习](https://www.zybuluo.com/hanbingtao/note/433855)
